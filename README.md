@@ -65,8 +65,9 @@ python scripts/run_study.py --smoke
 
 To explore interactively, install JupyterLab in the same environment and open the notebook. Run cells in order. The notebook uses CUDA when available. Hardware and library versions can affect numerical results.
 
-## Background
+## References and further reading
 
-- Kipf & Welling, [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907).
-- Yang, Cohen & Salakhutdinov, [Revisiting Semi-Supervised Learning with Graph Embeddings](https://arxiv.org/abs/1603.08861).
-- Shchur et al., [Pitfalls of Graph Neural Network Evaluation](https://arxiv.org/abs/1811.05868).
+- Kipf & Welling (ICLR 2017), [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907).
+- Yang, Cohen & Salakhutdinov (ICML 2016), [Revisiting Semi-Supervised Learning with Graph Embeddings](https://arxiv.org/abs/1603.08861).
+- Shchur et al. (2018), [Pitfalls of Graph Neural Network Evaluation](https://arxiv.org/abs/1811.05868).
+- Chen et al. (AAAI 2020), [Measuring and Relieving the Over-Smoothing Problem for Graph Neural Networks from the Topological View](https://ojs.aaai.org/index.php/AAAI/article/view/5747). This study uses a global mean over distinct node pairs. It does not estimate MADGap.
