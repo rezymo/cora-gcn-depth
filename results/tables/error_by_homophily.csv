@@ -1,0 +1,7 @@
+,,Test papers,Error rate (%)
+2 layers,at least half share the topic,882,13.4
+2 layers,less than half share the topic,118,63.6
+5 layers,at least half share the topic,882,31.7
+5 layers,less than half share the topic,118,71.2
+10 layers,at least half share the topic,882,79.7
+10 layers,less than half share the topic,118,87.3

@@ -1,0 +1,8 @@
+,Problems found
+Missing values (NaN) in the word features,0
+Papers with an all-zero word vector (no word at all),0
+Papers without any citation link (isolated nodes),0
+Papers that cite themselves (self-loops),0
+"Links stored in one direction only (A to B, but no B to A)",0
+Duplicated links,0
+Papers that appear in more than one split,0

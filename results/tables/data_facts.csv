@@ -1,0 +1,11 @@
+,Value
+Papers (nodes),2708
+Citation links (undirected edges),5278
+Entries in edge_index (each link is stored in both directions),10556
+Dictionary words (features per paper),1433
+Topics (classes),7
+Average number of links per paper,3.9
+Average number of words per paper,18.2
+Share of links between papers of the same topic (edge homophily),0.81
+Training / validation / test papers,140 / 500 / 1000
+Share of the largest topic among the test papers (accuracy of always guessing it),0.32
