@@ -1,0 +1,13 @@
+/data/
+/reports/
+/models/
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+*.pt
+*.pth
